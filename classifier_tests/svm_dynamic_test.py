@@ -9,7 +9,8 @@ DATA_FILE = "../data/landmarks.csv"
 X_train, X_test, y_train, y_test, train_seq_len, test_seq_len = load_dynamic_data_by_person(
     DATA_FILE,
     train_person_ids=[1, 2],
-    test_person_ids=[3]
+    test_person_ids=[3],
+    include_trajectory=True
 )
 
 print_test_train_split(X_train, X_test)

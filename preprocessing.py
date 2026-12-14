@@ -33,6 +33,37 @@ def normalize_row(row, num_points=21, mirror=False):
 
     return values
 
+def normalize_dynamic_sequence(group, include_trajectory=True):
+    first_row = group.iloc[0]
+
+    start_wrist_x = first_row["x0"]
+    start_wrist_y = first_row["y0"]
+
+    mid_x = first_row["x9"]
+    mid_y = first_row["y9"]
+
+    trajectory_scale = np.sqrt(
+        (mid_x - start_wrist_x) ** 2 +
+        (mid_y - start_wrist_y) ** 2
+    )
+
+    if trajectory_scale == 0:
+        trajectory_scale = 1e-6
+
+    frames = []
+
+    for _, row in group.iterrows():
+        values = normalize_row(row)
+
+        if include_trajectory:
+            delta_x = (row["x0"] - start_wrist_x) / trajectory_scale
+            delta_y = (row["y0"] - start_wrist_y) / trajectory_scale
+            values.extend([delta_x, delta_y])
+
+        frames.append(values)
+
+    return np.array(frames, dtype=np.float32)
+
 def normalize_landmarks(landmarks, mirror=False):
     wrist_x = landmarks[0].x
     wrist_y = landmarks[0].y
@@ -93,7 +124,7 @@ def load_static_data_by_person(file_path, train_person_ids, test_person_ids):
     return X_train, X_test, y_train, y_test
 
 
-def load_dynamic_data(file_path, max_seq_len=None):
+def load_dynamic_data(file_path, max_seq_len=None, include_trajectory=True):
     df = pd.read_csv(file_path)
     df = df[df["gesture_type"] == "dynamic"].copy()
 
@@ -108,7 +139,7 @@ def load_dynamic_data(file_path, max_seq_len=None):
         group = group.sort_values("frame_number")
 
         # normalize every frame separately
-        frames = np.array([normalize_row(row) for _, row in group.iterrows()])
+        frames = normalize_dynamic_sequence(group, include_trajectory)
 
         sequences.append(frames)
         labels.append(group["gesture"].iloc[0])
@@ -140,7 +171,8 @@ def load_dynamic_data(file_path, max_seq_len=None):
     return X, y, person_ids, seq_lengths
 
 
-def load_dynamic_data_by_person(file_path, train_person_ids, test_person_ids, max_seq_len=None):
+def load_dynamic_data_by_person(file_path, train_person_ids, test_person_ids,
+                                max_seq_len=None, include_trajectory=True):
     df = pd.read_csv(file_path)
     df = df[df["gesture_type"] == "dynamic"].copy()
 
@@ -156,10 +188,7 @@ def load_dynamic_data_by_person(file_path, train_person_ids, test_person_ids, ma
     for (person_id, session_id), group in grouped:
         group = group.sort_values("frame_number")
 
-        frames = np.array([
-            normalize_row(row)
-            for _, row in group.iterrows()
-        ])
+        frames = normalize_dynamic_sequence(group, include_trajectory)
 
         train_sequences.append(frames)
         train_labels.append(group["gesture"].iloc[0])
@@ -173,10 +202,7 @@ def load_dynamic_data_by_person(file_path, train_person_ids, test_person_ids, ma
     for (person_id, session_id), group in grouped:
         group = group.sort_values("frame_number")
 
-        frames = np.array([
-            normalize_row(row)
-            for _, row in group.iterrows()
-        ])
+        frames = normalize_dynamic_sequence(group, include_trajectory)
 
         test_sequences.append(frames)
         test_labels.append(group["gesture"].iloc[0])
@@ -229,7 +255,7 @@ def pad_sequences(sequences, max_seq_len):
     return X, seq_lengths
 
 
-def load_dynamic_data_for_dtw(file_path, train_person_ids, test_person_ids):
+def load_dynamic_data_for_dtw(file_path, train_person_ids, test_person_ids, include_trajectory=True):
     df = pd.read_csv(file_path)
     df = df[df["gesture_type"] == "dynamic"].copy()
 
@@ -245,10 +271,7 @@ def load_dynamic_data_for_dtw(file_path, train_person_ids, test_person_ids):
     for (person_id, session_id), group in grouped:
         group = group.sort_values("frame_number")
 
-        frames = np.array([
-            normalize_row(row)
-            for _, row in group.iterrows()
-        ])
+        frames = normalize_dynamic_sequence(group, include_trajectory)
 
         train_sequences.append(frames)
         train_labels.append(group["gesture"].iloc[0])
@@ -262,10 +285,7 @@ def load_dynamic_data_for_dtw(file_path, train_person_ids, test_person_ids):
     for (person_id, session_id), group in grouped:
         group = group.sort_values("frame_number")
 
-        frames = np.array([
-            normalize_row(row)
-            for _, row in group.iterrows()
-        ])
+        frames = normalize_dynamic_sequence(group, include_trajectory)
 
         test_sequences.append(frames)
         test_labels.append(group["gesture"].iloc[0])

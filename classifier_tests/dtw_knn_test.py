@@ -13,7 +13,7 @@ from time import perf_counter
 from preprocessing import load_dynamic_data_by_person
 
 
-DATA_FILE = "../data/landmarks.csv"
+DATA_FILE = "../data/landmarks_common_123.csv"
 
 TRAINING_SIZES = [120, 240, 360, 600, 900, 1200, 1439]
 
@@ -24,8 +24,8 @@ k = 15
 
 
 # Load dynamic gesture data
-X_train, X_test, y_train, y_test, train_seq_len, test_seq_len = load_dynamic_data_by_person(
-    DATA_FILE, [1, 2], [3]
+X_train, X_test, y_train, y_test, train_seq_len, test_seq_len = load_dynamic_data_by_person(DATA_FILE,[1, 2],[3],
+    include_trajectory=True
 )
 
 # Convert sequences to double precision

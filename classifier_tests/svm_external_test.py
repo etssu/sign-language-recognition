@@ -14,7 +14,7 @@ X_train, X_test, y_train, y_test = load_static_data_by_person(
 
 print_test_train_split(X_train, X_test)
 
-train_accuracy, test_accuracy, y_pred, training_time, pred_time = train_and_evaluate_svm(
+train_accuracy, test_accuracy, y_pred = train_and_evaluate_svm(
     X_train,
     X_test,
     y_train,
@@ -32,4 +32,3 @@ print_model_results(
 )
 
 print(f"Training time: {training_time}s")
-print(f"Average Prediction time: {pred_time}ms")

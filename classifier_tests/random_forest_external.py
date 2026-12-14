@@ -17,7 +17,7 @@ print_test_train_split(X_train, X_test)
 
 
 # Random Forest
-train_accuracy, test_accuracy, y_pred, training_time, pred_time = train_and_evaluate_random_forest(
+train_accuracy, test_accuracy, y_pred = train_and_evaluate_random_forest(
     X_train,
     X_test,
     y_train,
@@ -26,5 +26,3 @@ train_accuracy, test_accuracy, y_pred, training_time, pred_time = train_and_eval
 )
 
 print_model_results("RANDOM FOREST",train_accuracy,test_accuracy,y_pred,y_test)
-print(f"Training time: {training_time}s")
-print(f"Average Prediction time: {pred_time}ms")
