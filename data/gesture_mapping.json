@@ -1,270 +1,359 @@
 {
   "letter_a": {
-    "dataset_labels": ["A"]
+    "display_label": "A",
+    "dataset_labels": ["A1"]
   },
   "letter_a_acute": {
-    "dataset_labels": ["Á"]
+    "display_label": "Á",
+    "dataset_labels": ["Á1", "Á2"]
   },
   "letter_a_umlaut": {
-    "dataset_labels": ["Ä"]
+    "display_label": "Ä",
+    "dataset_labels": ["Ä1", "Ä2"]
   },
   "letter_b": {
-    "dataset_labels": ["B"]
+    "display_label": "B",
+    "dataset_labels": ["B1"]
   },
   "letter_c": {
-    "dataset_labels": ["C"]
+    "display_label": "C",
+    "dataset_labels": ["C1"]
   },
   "letter_c_caron": {
-    "dataset_labels": ["Č"]
+    "display_label": "Č",
+    "dataset_labels": ["Č1", "Č2"]
   },
   "letter_d": {
-    "dataset_labels": ["D"]
+    "display_label": "D",
+    "dataset_labels": ["D1"]
   },
   "letter_d_caron": {
-    "dataset_labels": ["Ď"]
+    "display_label": "Ď",
+    "dataset_labels": ["Ď1","Ď2"]
   },
   "letter_e": {
-    "dataset_labels": ["E"]
+    "display_label": "E",
+    "dataset_labels": ["E1"]
   },
   "letter_e_acute": {
-    "dataset_labels": ["É"]
+    "display_label": "É",
+    "dataset_labels": ["É1", "É2"]
   },
   "letter_f": {
-    "dataset_labels": ["F"]
+    "display_label": "F",
+    "dataset_labels": ["F1"]
   },
   "letter_g": {
-    "dataset_labels": ["G"]
+    "display_label": "G",
+    "dataset_labels": ["G1"]
   },
   "letter_h": {
-    "dataset_labels": ["H"]
+    "display_label": "H",
+    "dataset_labels": ["H1"]
   },
   "letter_ch": {
-    "dataset_labels": ["CH"]
+    "display_label": "CH",
+    "dataset_labels": ["CH1"]
   },
   "letter_i": {
-    "dataset_labels": ["I"]
+    "display_label": "I",
+    "dataset_labels": ["I1", "I2", "I3"]
   },
   "letter_i_acute": {
-    "dataset_labels": ["Í"]
+    "display_label": "Í",
+    "dataset_labels": ["Í1", "Í2", "Í3"]
   },
   "letter_j": {
-    "dataset_labels": ["J"]
+    "display_label": "J",
+    "dataset_labels": ["J1"]
   },
   "letter_k": {
-    "dataset_labels": ["K"]
+    "display_label": "K",
+    "dataset_labels": ["K1"]
   },
   "letter_l": {
-    "dataset_labels": ["L"]
+    "display_label": "L",
+    "dataset_labels": ["L1"]
   },
   "letter_l_acute": {
-    "dataset_labels": ["Ĺ"]
+    "display_label": "Ĺ",
+    "dataset_labels": ["Ĺ1", "Ĺ2"]
   },
   "letter_l_caron": {
-    "dataset_labels": ["Ľ"]
+    "display_label": "Ľ",
+    "dataset_labels": ["Ľ1", "Ľ2"]
   },
   "letter_m": {
-    "dataset_labels": ["M"]
+    "display_label": "M",
+    "dataset_labels": ["M1"]
   },
   "letter_n": {
-    "dataset_labels": ["N"]
+    "display_label": "N",
+    "dataset_labels": ["N1"]
   },
   "letter_n_caron": {
-    "dataset_labels": ["Ň"]
+    "display_label": "Ň",
+    "dataset_labels": ["Ň1", "Ň2"]
   },
   "letter_o": {
-    "dataset_labels": ["O"]
+    "display_label": "O",
+    "dataset_labels": ["O1", "O2"]
   },
   "letter_o_acute": {
-    "dataset_labels": ["Ó"]
+    "display_label": "Ó",
+    "dataset_labels": ["Ó1", "Ó2", "Ó3", "Ó4"]
   },
   "letter_o_circumflex": {
-    "dataset_labels": ["Ô"]
+    "display_label": "Ô",
+    "dataset_labels": ["Ô1", "Ô2", "Ô3", "Ô4"]
   },
   "letter_p": {
-    "dataset_labels": ["P"]
+    "display_label": "P",
+    "dataset_labels": ["P1"]
   },
   "letter_q": {
-    "dataset_labels": ["Q"]
+    "display_label": "Q",
+    "dataset_labels": ["Q1", "Q2"]
   },
   "letter_r": {
-    "dataset_labels": ["R"]
+    "display_label": "R",
+    "dataset_labels": ["R1", "R2"]
   },
   "letter_r_acute": {
-    "dataset_labels": ["Ŕ"]
+    "display_label": "Ŕ",
+    "dataset_labels": ["Ŕ1", "Ŕ2"]
   },
   "letter_s": {
-    "dataset_labels": ["S"]
+    "display_label": "S",
+    "dataset_labels": ["S1"]
   },
   "letter_s_caron": {
-    "dataset_labels": ["Š"]
+    "display_label": "Š",
+    "dataset_labels": ["Š1", "Š2"]
   },
   "letter_t": {
-    "dataset_labels": ["T"]
+    "display_label": "T",
+    "dataset_labels": ["T1"]
   },
   "letter_t_caron": {
-    "dataset_labels": ["Ť"]
+    "display_label": "Ť",
+    "dataset_labels": ["Ť1", "Ť2"]
   },
   "letter_u": {
-    "dataset_labels": ["U"]
+    "display_label": "U",
+    "dataset_labels": ["U1", "U2"]
   },
   "letter_u_acute": {
-    "dataset_labels": ["Ú"]
+    "display_label": "Ú",
+    "dataset_labels": ["Ú1", "Ú2", "Ú3"]
   },
   "letter_v": {
-    "dataset_labels": ["V"]
+    "display_label": "V",
+    "dataset_labels": ["V1", "V2"]
   },
   "letter_w": {
-    "dataset_labels": ["W"]
+    "display_label": "W",
+    "dataset_labels": ["W1", "W2"]
   },
   "letter_x": {
-    "dataset_labels": ["X"]
+    "display_label": "X",
+    "dataset_labels": ["X1", "X2"]
   },
   "letter_y": {
-    "dataset_labels": ["Y"]
+    "display_label": "Y",
+    "dataset_labels": ["Y1", "Y2"]
   },
   "letter_y_acute": {
-    "dataset_labels": ["Ý"]
+    "display_label": "Ý",
+    "dataset_labels": ["Ý1", "Ý2", "Ý3"]
   },
   "letter_z": {
-    "dataset_labels": ["Z"]
+    "display_label": "Z",
+    "dataset_labels": ["Z1", "Z2"]
   },
   "letter_z_caron": {
-    "dataset_labels": ["Ž"]
+    "display_label": "Ž",
+    "dataset_labels": ["Ž1", "Ž2", "Ž3", "Ž4", "Ž5"]
   },
 
   "greeting_farewell": {
-    "dataset_labels": ["Ahoj", "Dovidenia"]
+    "display_label": "Ahoj / Dovidenia",
+    "dataset_labels": ["Ahoj1", "Dovidenia1"]
   },
   "yes": {
-    "dataset_labels": ["Áno"]
+    "display_label": "Áno",
+    "dataset_labels": ["Áno1"]
   },
   "pain": {
-    "dataset_labels": ["Bolesť", "Bolieť"]
+    "display_label": "Bolesť",
+    "dataset_labels": ["Bolesť1", "Bolieť1"]
   },
   "thank_you": {
-    "dataset_labels": ["Ďakovať", "poďakovať"]
+    "display_label": "Ďakovať",
+    "dataset_labels": ["Ďakovať1", "poďakovať1"]
   },
   "no": {
-    "dataset_labels": ["Nie"]
+    "display_label": "Nie",
+    "dataset_labels": ["Nie1"]
   },
   "pronoun_i": {
-    "dataset_labels": ["Ja"]
+    "display_label": "Ja",
+    "dataset_labels": ["Ja1"]
   },
   "pronoun_you_singular": {
-    "dataset_labels": ["Ty"]
+    "display_label": "Ty",
+    "dataset_labels": ["Ty1"]
   },
   "pronoun_we": {
-    "dataset_labels": ["My"]
+    "display_label": "My",
+    "dataset_labels": ["My1"]
   },
   "pronoun_you_plural": {
-    "dataset_labels": ["Vy"]
+    "display_label": "Vy",
+    "dataset_labels": ["Vy1"]
   },
   "pronoun_he_she": {
-    "dataset_labels": ["On","Ona"]
+    "display_label": "On / Ona",
+    "dataset_labels": ["On1", "Ona1"]
   },
   "pronoun_they": {
-    "dataset_labels": ["Oni"]
+    "display_label": "Oni",
+    "dataset_labels": ["Oni1"]
   },
   "ask": {
-    "dataset_labels": ["Poprosiť", "Požiadať", "Žiadať"]
+    "display_label": "Požiadať",
+    "dataset_labels": ["Poprosiť1", "Požiadať1", "Žiadať1"]
   },
   "water": {
-    "dataset_labels": ["Voda"]
+    "display_label": "Voda",
+    "dataset_labels": ["Voda1"]
   },
   "eat": {
-    "dataset_labels": ["Jesť"]
+    "display_label": "Jesť",
+    "dataset_labels": ["Jesť1"]
   },
   "drink": {
-    "dataset_labels": ["Piť"]
+    "display_label": "Piť",
+    "dataset_labels": ["Piť1"]
   },
   "want": {
-    "dataset_labels": ["Chcieť"]
+    "display_label": "Chcieť",
+    "dataset_labels": ["Chcieť1"]
   },
   "understand": {
-    "dataset_labels": ["Rozumieť"]
+    "display_label": "Rozumieť",
+    "dataset_labels": ["Rozumieť1"]
   },
   "learn": {
-    "dataset_labels": ["Učiť sa"]
+    "display_label": "Učiť sa",
+    "dataset_labels": ["Učiť sa1"]
   },
   "see": {
-    "dataset_labels": ["Vidieť"]
+    "display_label": "Vidieť",
+    "dataset_labels": ["Vidieť1"]
   },
   "go": {
-    "dataset_labels": ["Ísť"]
+    "display_label": "Ísť",
+    "dataset_labels": ["Ísť1"]
   },
   "come": {
-    "dataset_labels": ["Prísť", "prichádzať"]
+    "display_label": "Prísť",
+    "dataset_labels": ["Prísť1", "prichádzať1"]
   },
   "good": {
-    "dataset_labels": ["Dobrý"]
+    "display_label": "Dobrý",
+    "dataset_labels": ["Dobrý1"]
   },
   "bad": {
-    "dataset_labels": ["Zlý"]
+    "display_label": "Zlý",
+    "dataset_labels": ["Zlý1"]
   },
   "big": {
-    "dataset_labels": ["Veľký"]
+    "display_label": "Veľký",
+    "dataset_labels": ["Veľký1"]
   },
   "small": {
-    "dataset_labels": ["Malý"]
+    "display_label": "Malý",
+    "dataset_labels": ["Malý1"]
   },
   "tired": {
-    "dataset_labels": ["Unavený"]
+    "display_label": "Unavený",
+    "dataset_labels": ["Unavený1"]
   },
   "tomorrow": {
-    "dataset_labels": ["Zajtra"]
+    "display_label": "Zajtra",
+    "dataset_labels": ["Zajtra1"]
   },
   "who": {
-    "dataset_labels": ["Kto", "ktorý", "ktože"]
+    "display_label": "Kto",
+    "dataset_labels": ["Kto1", "ktorý1", "ktože1"]
   },
   "where": {
-    "dataset_labels": ["Kde"]
+    "display_label": "Kde",
+    "dataset_labels": ["Kde1"]
   },
   "when": {
-    "dataset_labels": ["Kedy"]
+    "display_label": "Kedy",
+    "dataset_labels": ["Kedy1"]
   },
   "how": {
-    "dataset_labels": ["Ako"]
+    "display_label": "Ako",
+    "dataset_labels": ["Ako1"]
   },
   "why": {
-    "dataset_labels": ["Prečo"]
+    "display_label": "Prečo",
+    "dataset_labels": ["Prečo1"]
   },
   "phone": {
-    "dataset_labels": ["Telefón"]
+    "display_label": "Telefón",
+    "dataset_labels": ["Telefón1"]
   },
   "go_home": {
-    "dataset_labels": ["Ísť domov"]
+    "display_label": "Ísť domov",
+    "dataset_labels": ["Ísť domov1"]
   },
   "school": {
-    "dataset_labels": ["Škola"]
+    "display_label": "Škola",
+    "dataset_labels": ["Škola1"]
   },
   "university": {
-    "dataset_labels": ["Vysoká škola"]
+    "display_label": "Vysoká škola",
+    "dataset_labels": ["Vysoká škola1"]
   },
   "food": {
-    "dataset_labels": ["Jedlo"]
+    "display_label": "Jedlo",
+    "dataset_labels": ["Jedlo1"]
   },
   "friend": {
-    "dataset_labels": ["Kamarát"]
+    "display_label": "Kamarát",
+    "dataset_labels": ["Kamarát1"]
   },
   "write": {
-    "dataset_labels": ["Písať"]
+    "display_label": "Písať",
+    "dataset_labels": ["Písať1"]
   },
   "day": {
-    "dataset_labels": ["Deň"]
+    "display_label": "Deň",
+    "dataset_labels": ["Deň1"]
   },
   "dog": {
-    "dataset_labels": ["Pes"]
+    "display_label": "Pes",
+    "dataset_labels": ["Pes1"]
   },
   "money": {
-    "dataset_labels": ["Peniaze"]
+    "display_label": "Peniaze",
+    "dataset_labels": ["Peniaze1"]
   },
   "affection": {
-    "dataset_labels": ["Láska"]
+    "display_label": "Láska",
+    "dataset_labels": ["Láska1"]
   },
   "like": {
-    "dataset_labels": ["mať rád"]
+    "display_label": "mať rád",
+    "dataset_labels": ["mať rád1"]
   },
   "love": {
-    "dataset_labels": ["Milovať"]
+    "display_label": "Milovať",
+    "dataset_labels": ["Milovať1"]
   }
 }

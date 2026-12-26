@@ -6,30 +6,22 @@ OUTPUT_FILE = "data/landmarks_common_123.csv"
 
 df = pd.read_csv(DATA_FILE)
 
-# Только динамические жесты
-dynamic_df = df[df["gesture_type"] == "dynamic"]
+letters = ["Z", "Ž"]
+label = "J"
+person = 1
 
-# Жесты, общие для всех трёх персон
-common_gestures = (
-    set(dynamic_df[dynamic_df["person_id"] == 1]["gesture"].unique())
-    & set(dynamic_df[dynamic_df["person_id"] == 2]["gesture"].unique())
-    & set(dynamic_df[dynamic_df["person_id"] == 3]["gesture"].unique())
+subset = df[
+    (df["gesture"] == label) &
+    (df["person_id"] == person)
+]
+
+details = (
+    subset.groupby("session_id")
+    .agg(
+        frames=("frame_number", "count"),
+        first_frame=("frame_number", "min"),
+        last_frame=("frame_number", "max")
+    )
 )
 
-print("Common gestures:", len(common_gestures))
-print(sorted(common_gestures))
-
-# Оставляем только общие жесты трёх персон
-common_df = dynamic_df[
-    (dynamic_df["person_id"].isin([1, 2, 3]))
-    & (dynamic_df["gesture"].isin(common_gestures))
-].copy()
-
-# Проверяем количество жестов у каждой персоны
-print("\nGestures per person:")
-print(common_df.groupby("person_id")["gesture"].nunique())
-
-# Сохраняем
-common_df.to_csv(OUTPUT_FILE, index=False)
-
-print("\nSaved:", OUTPUT_FILE)
+print(details)
